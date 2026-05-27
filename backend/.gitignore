@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (real secrets — never commit this)
+.env
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime data
+data/*
+!data/roleSkills.json
+!data/skillResources.js

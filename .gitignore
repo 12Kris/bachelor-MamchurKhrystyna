@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+
+# Environment / secrets — never commit real .env (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist
+dist-ssr
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor junk
+.DS_Store
+.vscode
+.idea
+
+# macOS duplicate artifacts (e.g. "package-lock 2.json")
+* 2.*
+* [0-9].*
+

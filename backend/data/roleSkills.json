@@ -1,0 +1,48 @@
+{
+  "Frontend Developer":         ["JavaScript", "TypeScript", "React", "HTML", "CSS", "Tailwind", "REST", "Git"],
+  "Backend Developer":          ["Node.js", "Python", "PostgreSQL", "MongoDB", "REST", "GraphQL", "Docker", "Git"],
+  "Full-Stack Developer":       ["JavaScript", "TypeScript", "React", "Node.js", "PostgreSQL", "REST", "Docker", "Git"],
+  "Mobile Developer":           ["Swift", "Kotlin", "React Native", "Flutter", "iOS", "Android", "REST", "Git"],
+  "iOS Developer":              ["Swift", "SwiftUI", "Objective-C", "Xcode", "Cocoa Touch", "REST", "Git"],
+  "Android Developer":          ["Kotlin", "Java", "Jetpack Compose", "Android SDK", "Gradle", "REST", "Git"],
+  "Game Developer":             ["C#", "Unity", "C++", "Unreal Engine", "Blender", "Git"],
+  "Embedded Engineer":          ["C", "C++", "RTOS", "ARM", "Assembly", "Linux", "Git"],
+  "Tech Lead":                  ["Architecture", "Mentoring", "Code Review", "Agile", "English", "CI/CD", "AWS", "Docker"],
+  "Software Architect":         ["Architecture", "Design Patterns", "Microservices", "Event-Driven Architecture", "English", "Docker", "Kubernetes", "AWS"],
+  "Software Engineer":          ["JavaScript", "Python", "SQL", "REST", "Git", "Docker", "CI/CD", "Linux"],
+  "Software Developer":         ["JavaScript", "Python", "SQL", "REST", "Git", "Docker", "CI/CD", "Linux"],
+
+  "Data Scientist":             ["Python", "Machine Learning", "Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch", "SQL"],
+  "Data Engineer":              ["Python", "SQL", "Spark", "Airflow", "Kafka", "BigQuery", "Snowflake", "AWS"],
+  "Data Analyst":               ["SQL", "Excel", "Tableau", "Power BI", "Python", "Pandas", "Looker"],
+  "Machine Learning Engineer":  ["Python", "PyTorch", "TensorFlow", "Pandas", "Scikit-learn", "MLOps", "Docker", "AWS"],
+  "AI Engineer":                ["Python", "LLM", "PyTorch", "TensorFlow", "LangChain", "NLP", "OpenAI", "Hugging Face"],
+
+  "DevOps Engineer":            ["Docker", "Kubernetes", "Terraform", "CI/CD", "AWS", "Linux", "Bash", "Ansible"],
+  "Site Reliability Engineer":  ["Kubernetes", "Prometheus", "Grafana", "Terraform", "Linux", "Bash", "Python", "CI/CD"],
+  "Cloud Engineer":             ["AWS", "GCP", "Azure", "Terraform", "Kubernetes", "Docker", "IAM", "Linux"],
+  "Security Engineer":          ["OWASP", "Penetration Testing", "Network Security", "Cryptography", "Linux", "Bash", "Python"],
+  "Database Administrator":     ["SQL", "PostgreSQL", "MySQL", "Performance Tuning", "Backup & Recovery", "Replication", "MongoDB"],
+  "Network Engineer":           ["TCP/IP", "Routing", "BGP", "VPN", "Firewall", "Linux", "Cisco"],
+
+  "QA Engineer":                ["Qase", "Cypress", "English"],
+  "Automation QA Engineer":     ["Qase", "Cypress", "English"],
+  "Manual QA Engineer":         ["Qase", "Cypress", "English"],
+
+  "UX/UI Designer":             ["Figma", "Prototyping", "User Research", "Sketch", "Adobe XD", "InVision", "Webflow"],
+  "Graphic Designer":           ["Typography", "Color Theory", "Branding", "Figma", "Photoshop", "Illustrator", "InDesign"],
+  "Motion Designer":            ["Animation Principles", "After Effects", "Cinema 4D", "Premiere Pro", "Illustrator", "Photoshop"],
+
+  "Product Manager":            ["Agile", "Scrum", "English", "Roadmapping", "Stakeholder Management", "User Research", "Google Analytics", "SQL"],
+  "Project Manager":            ["Agile", "Scrum", "Kanban", "Waterfall", "English", "Risk Management", "Stakeholder Management", "SAFe"],
+  "Engineering Manager":        ["Agile", "Mentoring", "Code Review", "Architecture", "English", "Stakeholder Management", "CI/CD", "AWS"],
+  "Scrum Master":               ["Scrum", "Agile", "Kanban", "Facilitation", "Coaching", "English", "SAFe", "Lean"],
+  "Business Analyst":           ["SQL", "Stakeholder Management", "BPMN", "UML", "English", "Excel", "Tableau", "Power BI"],
+
+  "Technical Writer":           ["English", "Documentation Best Practices", "Markdown", "Git", "AsciiDoc", "MadCap"],
+
+  "HR Manager":                 ["English", "Onboarding", "Performance Management", "Employer Branding", "Labor Law", "HRIS", "BambooHR"],
+  "Recruiter":                  ["English", "Sourcing", "Boolean Search", "Headhunting", "Interviewing", "LinkedIn Recruiter", "ATS"],
+  "Talent Acquisition Specialist": ["English", "Sourcing", "Boolean Search", "Interviewing", "Headhunting", "LinkedIn Recruiter", "ATS"],
+  "HR Business Partner":        ["English", "Performance Management", "Employee Engagement", "Coaching", "HRIS", "Workday", "BambooHR"]
+}
